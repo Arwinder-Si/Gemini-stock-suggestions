@@ -1,12 +1,12 @@
 {
-    "trading_date": "2026-11-28",
-    "generated_at": "2026-11-28 01:01:24 IST",
+    "trading_date": "2026-12-01",
+    "generated_at": "2026-12-01 04:57:38 IST",
     "universe": "large",
     "symbols": {
-        "VOLTAS": "3718",
-        "HCLTECH": "7229",
-        "HINDUNILVR": "1394",
-        "DELHIVERY": "9599",
-        "POLICYBZR": "6656"
+        "TATACONSUM": "3432",
+        "BEL": "383",
+        "MANKIND": "15380",
+        "DABUR": "772",
+        "PERSISTENT": "18365"
     }
 }

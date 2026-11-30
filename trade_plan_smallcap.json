@@ -1,9 +1,9 @@
 {
-    "trading_date": "2026-11-28",
-    "generated_at": "2026-11-28 01:01:28 IST",
+    "trading_date": "2026-12-01",
+    "generated_at": "2026-12-01 04:57:42 IST",
     "universe": "small",
     "symbols": {
-        "ANGELONE": "324",
-        "BANKINDIA": "4745"
+        "COFORGE": "11543",
+        "PERSISTENT": "18365"
     }
 }
