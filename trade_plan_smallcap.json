@@ -1,8 +1,6 @@
 {
-    "trading_date": "2026-12-02",
-    "generated_at": "2026-12-02 13:32:15 IST",
+    "trading_date": "2026-12-04",
+    "generated_at": "2026-12-03 18:09:51 IST",
     "universe": "small",
-    "symbols": {
-        "NYKAA": "6545"
-    }
+    "symbols": {}
 }

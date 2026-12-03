@@ -1,12 +1,12 @@
 {
-    "trading_date": "2026-12-02",
-    "generated_at": "2026-12-02 13:32:11 IST",
+    "trading_date": "2026-12-04",
+    "generated_at": "2026-12-03 18:09:47 IST",
     "universe": "large",
     "symbols": {
-        "GRASIM": "1232",
-        "PHOENIXLTD": "14552",
-        "MANKIND": "15380",
-        "POWERGRID": "14977",
-        "NHPC": "17400"
+        "CIPLA": "694",
+        "SRF": "3273",
+        "ABBOTINDIA": "17903",
+        "AUROPHARMA": "275",
+        "BIOCON": "11373"
     }
 }
