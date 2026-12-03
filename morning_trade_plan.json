@@ -1,27 +1,12 @@
 {
-    "trading_date": "2026-12-02",
-    "generated_at": "2026-12-02 01:52:05 IST",
+    "trading_date": "2026-12-03",
+    "generated_at": "2026-12-03 07:03:23 IST",
     "source": "morning_refiner",
     "market_regime": "BULLISH",
-    "gap_prediction_pct": 1.2774746615456771,
-    "gap_bias": "Strong Bullish Open (Gap Up > 0.5%)",
+    "gap_prediction_pct": 0.4053082272263888,
+    "gap_bias": "Mild Bullish Open",
     "min_morning_score": 60.0,
     "earnings_result_today": [],
-    "symbols": {
-        "TATACONSUM": "3432"
-    },
-    "rankings": [
-        {
-            "symbol": "TATACONSUM",
-            "morning_score": 64.6,
-            "screener_score": 91,
-            "sentiment_7d": 0.0,
-            "sector": "FMCG",
-            "vol_ratio": 3.3,
-            "rsi": 66.0,
-            "security_id": "3432",
-            "in_evening_plan": true,
-            "earnings_result_today": false
-        }
-    ]
+    "symbols": {},
+    "rankings": []
 }
