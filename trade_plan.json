@@ -1,12 +1,11 @@
 {
-    "trading_date": "2026-12-04",
-    "generated_at": "2026-12-03 18:09:47 IST",
+    "trading_date": "2026-12-05",
+    "generated_at": "2026-12-05 00:38:27 IST",
     "universe": "large",
     "symbols": {
+        "FLUOROCHEM": "13750",
+        "HINDUNILVR": "1394",
         "CIPLA": "694",
-        "SRF": "3273",
-        "ABBOTINDIA": "17903",
-        "AUROPHARMA": "275",
-        "BIOCON": "11373"
+        "AXISBANK": "5900"
     }
 }
