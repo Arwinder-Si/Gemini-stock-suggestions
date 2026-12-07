@@ -1,11 +1,12 @@
 {
-    "trading_date": "2026-12-05",
-    "generated_at": "2026-12-05 00:38:27 IST",
+    "trading_date": "2026-12-08",
+    "generated_at": "2026-12-08 05:22:14 IST",
     "universe": "large",
     "symbols": {
         "FLUOROCHEM": "13750",
-        "HINDUNILVR": "1394",
-        "CIPLA": "694",
-        "AXISBANK": "5900"
+        "TECHM": "13538",
+        "LTTS": "18564",
+        "HCLTECH": "7229",
+        "WIPRO": "3787"
     }
 }
