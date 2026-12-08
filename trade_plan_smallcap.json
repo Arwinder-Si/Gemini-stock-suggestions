@@ -1,6 +1,8 @@
 {
-    "trading_date": "2026-12-08",
-    "generated_at": "2026-12-08 05:22:16 IST",
+    "trading_date": "2026-12-09",
+    "generated_at": "2026-12-09 03:29:45 IST",
     "universe": "small",
-    "symbols": {}
+    "symbols": {
+        "TATAELXSI": "3411"
+    }
 }

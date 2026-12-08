@@ -1,12 +1,12 @@
 {
-    "trading_date": "2026-12-08",
-    "generated_at": "2026-12-08 05:22:14 IST",
+    "trading_date": "2026-12-09",
+    "generated_at": "2026-12-09 03:29:42 IST",
     "universe": "large",
     "symbols": {
-        "FLUOROCHEM": "13750",
         "TECHM": "13538",
-        "LTTS": "18564",
         "HCLTECH": "7229",
-        "WIPRO": "3787"
+        "INFY": "1594",
+        "BHARATFORG": "422",
+        "TATAELXSI": "3411"
     }
 }
