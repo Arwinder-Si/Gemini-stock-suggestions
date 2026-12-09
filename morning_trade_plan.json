@@ -1,12 +1,79 @@
 {
-    "trading_date": "2026-12-08",
-    "generated_at": "2026-12-08 19:25:25 IST",
+    "trading_date": "2026-12-09",
+    "generated_at": "2026-12-09 21:25:03 IST",
     "source": "morning_refiner",
     "market_regime": "BULLISH",
-    "gap_prediction_pct": -0.34309262932098306,
-    "gap_bias": "Mild Bearish Open",
+    "gap_prediction_pct": 0.6720498865288131,
+    "gap_bias": "Strong Bullish Open (Gap Up > 0.5%)",
     "min_morning_score": 60.0,
     "earnings_result_today": [],
-    "symbols": {},
-    "rankings": []
+    "symbols": {
+        "TECHM": "13538",
+        "HCLTECH": "7229",
+        "INFY": "1594",
+        "BHARATFORG": "422",
+        "TATAELXSI": "3411"
+    },
+    "rankings": [
+        {
+            "symbol": "TECHM",
+            "morning_score": 70.0,
+            "screener_score": 100,
+            "sentiment_7d": 0.0,
+            "sector": "IT",
+            "vol_ratio": 2.4,
+            "rsi": 65.0,
+            "security_id": "13538",
+            "in_evening_plan": true,
+            "earnings_result_today": false
+        },
+        {
+            "symbol": "HCLTECH",
+            "morning_score": 67.6,
+            "screener_score": 96,
+            "sentiment_7d": 0.0,
+            "sector": "IT",
+            "vol_ratio": 1.8,
+            "rsi": 66.0,
+            "security_id": "7229",
+            "in_evening_plan": true,
+            "earnings_result_today": false
+        },
+        {
+            "symbol": "INFY",
+            "morning_score": 67.0,
+            "screener_score": 95,
+            "sentiment_7d": 0.0,
+            "sector": "IT",
+            "vol_ratio": 2.0,
+            "rsi": 64.0,
+            "security_id": "1594",
+            "in_evening_plan": true,
+            "earnings_result_today": false
+        },
+        {
+            "symbol": "BHARATFORG",
+            "morning_score": 64.0,
+            "screener_score": 90,
+            "sentiment_7d": 0.0,
+            "sector": "Auto",
+            "vol_ratio": 6.4,
+            "rsi": 58.0,
+            "security_id": "422",
+            "in_evening_plan": true,
+            "earnings_result_today": false
+        },
+        {
+            "symbol": "TATAELXSI",
+            "morning_score": 63.4,
+            "screener_score": 89,
+            "sentiment_7d": 0.0,
+            "sector": "IT",
+            "vol_ratio": 2.6,
+            "rsi": 66.0,
+            "security_id": "3411",
+            "in_evening_plan": true,
+            "earnings_result_today": false
+        }
+    ]
 }
