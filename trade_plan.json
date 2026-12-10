@@ -1,12 +1,12 @@
 {
-    "trading_date": "2026-12-09",
-    "generated_at": "2026-12-09 03:29:42 IST",
+    "trading_date": "2026-12-10",
+    "generated_at": "2026-12-10 06:26:49 IST",
     "universe": "large",
     "symbols": {
-        "TECHM": "13538",
+        "NYKAA": "6545",
         "HCLTECH": "7229",
-        "INFY": "1594",
-        "BHARATFORG": "422",
-        "TATAELXSI": "3411"
+        "TCS": "11536",
+        "BIOCON": "11373",
+        "DIXON": "21690"
     }
 }

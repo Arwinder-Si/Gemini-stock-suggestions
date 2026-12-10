@@ -1,8 +1,10 @@
 {
-    "trading_date": "2026-12-09",
-    "generated_at": "2026-12-09 03:29:45 IST",
+    "trading_date": "2026-12-10",
+    "generated_at": "2026-12-10 06:26:53 IST",
     "universe": "small",
     "symbols": {
-        "TATAELXSI": "3411"
+        "NYKAA": "6545",
+        "TATAELXSI": "3411",
+        "KPITTECH": "9683"
     }
 }
