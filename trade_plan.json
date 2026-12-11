@@ -1,12 +1,12 @@
 {
-    "trading_date": "2026-12-10",
-    "generated_at": "2026-12-10 06:26:49 IST",
+    "trading_date": "2026-12-11",
+    "generated_at": "2026-12-11 09:03:29 IST",
     "universe": "large",
     "symbols": {
-        "NYKAA": "6545",
-        "HCLTECH": "7229",
-        "TCS": "11536",
         "BIOCON": "11373",
-        "DIXON": "21690"
+        "HAL": "2303",
+        "TATAELXSI": "3411",
+        "MPHASIS": "4503",
+        "JINDALSTEL": "6733"
     }
 }
