@@ -1,12 +1,12 @@
 {
-    "trading_date": "2026-12-11",
-    "generated_at": "2026-12-11 09:03:29 IST",
+    "trading_date": "2026-12-12",
+    "generated_at": "2026-12-12 08:55:49 IST",
     "universe": "large",
     "symbols": {
-        "BIOCON": "11373",
-        "HAL": "2303",
-        "TATAELXSI": "3411",
-        "MPHASIS": "4503",
-        "JINDALSTEL": "6733"
+        "APOLLOTYRE": "163",
+        "INFY": "1594",
+        "GLENMARK": "7406",
+        "DRREDDY": "881",
+        "TATAELXSI": "3411"
     }
 }

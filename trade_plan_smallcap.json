@@ -1,8 +1,9 @@
 {
-    "trading_date": "2026-12-11",
-    "generated_at": "2026-12-11 09:03:32 IST",
+    "trading_date": "2026-12-12",
+    "generated_at": "2026-12-12 08:55:52 IST",
     "universe": "small",
     "symbols": {
+        "CDSL": "21174",
         "TATAELXSI": "3411"
     }
 }
