@@ -1,12 +1,12 @@
 {
-    "trading_date": "2026-12-12",
-    "generated_at": "2026-12-12 08:55:49 IST",
+    "trading_date": "2026-12-15",
+    "generated_at": "2026-12-15 13:13:13 IST",
     "universe": "large",
     "symbols": {
-        "APOLLOTYRE": "163",
-        "INFY": "1594",
-        "GLENMARK": "7406",
-        "DRREDDY": "881",
-        "TATAELXSI": "3411"
+        "SUNPHARMA": "3351",
+        "NATCOPHARM": "3918",
+        "DELHIVERY": "9599",
+        "BOSCHLTD": "2181",
+        "PIDILITIND": "2664"
     }
 }

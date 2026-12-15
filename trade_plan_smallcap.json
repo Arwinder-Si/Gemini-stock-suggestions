@@ -1,9 +1,9 @@
 {
-    "trading_date": "2026-12-12",
-    "generated_at": "2026-12-12 08:55:52 IST",
+    "trading_date": "2026-12-15",
+    "generated_at": "2026-12-15 13:13:16 IST",
     "universe": "small",
     "symbols": {
-        "CDSL": "21174",
-        "TATAELXSI": "3411"
+        "CAMS": "342",
+        "DELHIVERY": "9599"
     }
 }
