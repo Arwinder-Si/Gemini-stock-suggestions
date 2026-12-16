@@ -1,12 +1,12 @@
 {
-    "trading_date": "2026-12-16",
-    "generated_at": "2026-12-16 10:17:48 IST",
+    "trading_date": "2026-12-17",
+    "generated_at": "2026-12-17 01:27:50 IST",
     "universe": "large",
     "symbols": {
         "LT": "11483",
-        "TECHM": "13538",
-        "HDFCLIFE": "467",
         "GLENMARK": "7406",
-        "BHARATFORG": "422"
+        "SUNPHARMA": "3351",
+        "HCLTECH": "7229",
+        "SIEMENS": "3150"
     }
 }

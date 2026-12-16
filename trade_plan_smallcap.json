@@ -1,9 +1,8 @@
 {
-    "trading_date": "2026-12-16",
-    "generated_at": "2026-12-16 10:17:52 IST",
+    "trading_date": "2026-12-17",
+    "generated_at": "2026-12-17 01:27:53 IST",
     "universe": "small",
     "symbols": {
-        "DELHIVERY": "9599",
-        "NAM-INDIA": "357"
+        "MAHABANK": "11377"
     }
 }
