@@ -1,53 +1,12 @@
 {
     "trading_date": "2026-12-16",
-    "generated_at": "2026-12-16 04:05:53 IST",
+    "generated_at": "2026-12-16 19:26:43 IST",
     "source": "morning_refiner",
     "market_regime": "BULLISH",
-    "gap_prediction_pct": 0.561862641412767,
-    "gap_bias": "Strong Bullish Open (Gap Up > 0.5%)",
+    "gap_prediction_pct": -1.047855728056791,
+    "gap_bias": "Strong Bearish Open (Gap Down < -0.5%)",
     "min_morning_score": 60.0,
     "earnings_result_today": [],
-    "symbols": {
-        "NATCOPHARM": "3918",
-        "SUNPHARMA": "3351",
-        "DELHIVERY": "9599"
-    },
-    "rankings": [
-        {
-            "symbol": "NATCOPHARM",
-            "morning_score": 64.0,
-            "screener_score": 90,
-            "sentiment_7d": 0.0,
-            "sector": "Pharma",
-            "vol_ratio": 3.4,
-            "rsi": 67.0,
-            "security_id": "3918",
-            "in_evening_plan": true,
-            "earnings_result_today": false
-        },
-        {
-            "symbol": "SUNPHARMA",
-            "morning_score": 64.0,
-            "screener_score": 90,
-            "sentiment_7d": 0.0,
-            "sector": "Pharma",
-            "vol_ratio": 2.4,
-            "rsi": 66.0,
-            "security_id": "3351",
-            "in_evening_plan": true,
-            "earnings_result_today": false
-        },
-        {
-            "symbol": "DELHIVERY",
-            "morning_score": 64.0,
-            "screener_score": 90,
-            "sentiment_7d": 0.0,
-            "sector": "New-Age",
-            "vol_ratio": 3.4,
-            "rsi": 66.0,
-            "security_id": "9599",
-            "in_evening_plan": true,
-            "earnings_result_today": false
-        }
-    ]
+    "symbols": {},
+    "rankings": []
 }
