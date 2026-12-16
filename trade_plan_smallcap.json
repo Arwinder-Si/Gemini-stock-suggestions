@@ -1,9 +1,9 @@
 {
-    "trading_date": "2026-12-15",
-    "generated_at": "2026-12-15 13:13:16 IST",
+    "trading_date": "2026-12-16",
+    "generated_at": "2026-12-16 10:17:52 IST",
     "universe": "small",
     "symbols": {
-        "CAMS": "342",
-        "DELHIVERY": "9599"
+        "DELHIVERY": "9599",
+        "NAM-INDIA": "357"
     }
 }

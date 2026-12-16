@@ -1,12 +1,12 @@
 {
-    "trading_date": "2026-12-15",
-    "generated_at": "2026-12-15 13:13:13 IST",
+    "trading_date": "2026-12-16",
+    "generated_at": "2026-12-16 10:17:48 IST",
     "universe": "large",
     "symbols": {
-        "SUNPHARMA": "3351",
-        "NATCOPHARM": "3918",
-        "DELHIVERY": "9599",
-        "BOSCHLTD": "2181",
-        "PIDILITIND": "2664"
+        "LT": "11483",
+        "TECHM": "13538",
+        "HDFCLIFE": "467",
+        "GLENMARK": "7406",
+        "BHARATFORG": "422"
     }
 }
