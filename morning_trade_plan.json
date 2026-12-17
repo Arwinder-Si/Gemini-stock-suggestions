@@ -1,12 +1,27 @@
 {
-    "trading_date": "2026-12-16",
-    "generated_at": "2026-12-16 19:26:43 IST",
+    "trading_date": "2026-12-17",
+    "generated_at": "2026-12-17 14:43:47 IST",
     "source": "morning_refiner",
     "market_regime": "BULLISH",
-    "gap_prediction_pct": -1.047855728056791,
-    "gap_bias": "Strong Bearish Open (Gap Down < -0.5%)",
+    "gap_prediction_pct": 0.862267609767339,
+    "gap_bias": "Strong Bullish Open (Gap Up > 0.5%)",
     "min_morning_score": 60.0,
     "earnings_result_today": [],
-    "symbols": {},
-    "rankings": []
+    "symbols": {
+        "LT": "11483"
+    },
+    "rankings": [
+        {
+            "symbol": "LT",
+            "morning_score": 64.0,
+            "screener_score": 90,
+            "sentiment_7d": 0.0,
+            "sector": "Infra",
+            "vol_ratio": 2.2,
+            "rsi": 66.0,
+            "security_id": "11483",
+            "in_evening_plan": true,
+            "earnings_result_today": false
+        }
+    ]
 }
