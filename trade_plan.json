@@ -1,12 +1,12 @@
 {
-    "trading_date": "2026-12-17",
-    "generated_at": "2026-12-17 01:27:50 IST",
+    "trading_date": "2026-12-18",
+    "generated_at": "2026-12-17 22:09:35 IST",
     "universe": "large",
     "symbols": {
-        "LT": "11483",
-        "GLENMARK": "7406",
-        "SUNPHARMA": "3351",
-        "HCLTECH": "7229",
-        "SIEMENS": "3150"
+        "SIEMENS": "3150",
+        "ABB": "13",
+        "LUPIN": "10440",
+        "CESC": "628",
+        "IPCALAB": "1633"
     }
 }

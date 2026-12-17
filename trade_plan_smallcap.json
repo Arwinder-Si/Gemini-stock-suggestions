@@ -1,8 +1,9 @@
 {
-    "trading_date": "2026-12-17",
-    "generated_at": "2026-12-17 01:27:53 IST",
+    "trading_date": "2026-12-18",
+    "generated_at": "2026-12-17 22:09:39 IST",
     "universe": "small",
     "symbols": {
-        "MAHABANK": "11377"
+        "KPITTECH": "9683",
+        "MOTILALOFS": "14947"
     }
 }
