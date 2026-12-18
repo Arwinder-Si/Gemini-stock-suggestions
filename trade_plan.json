@@ -1,12 +1,12 @@
 {
-    "trading_date": "2026-12-18",
-    "generated_at": "2026-12-17 22:09:35 IST",
+    "trading_date": "2026-12-19",
+    "generated_at": "2026-12-18 21:47:59 IST",
     "universe": "large",
     "symbols": {
-        "SIEMENS": "3150",
-        "ABB": "13",
-        "LUPIN": "10440",
-        "CESC": "628",
-        "IPCALAB": "1633"
+        "NYKAA": "6545",
+        "BALKRISIND": "335",
+        "ALKEM": "11703",
+        "LT": "11483",
+        "MARICO": "4067"
     }
 }

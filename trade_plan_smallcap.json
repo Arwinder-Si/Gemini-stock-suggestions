@@ -1,9 +1,10 @@
 {
-    "trading_date": "2026-12-18",
-    "generated_at": "2026-12-17 22:09:39 IST",
+    "trading_date": "2026-12-19",
+    "generated_at": "2026-12-18 21:48:04 IST",
     "universe": "small",
     "symbols": {
-        "KPITTECH": "9683",
-        "MOTILALOFS": "14947"
+        "BSE": "19585",
+        "NYKAA": "6545",
+        "DELHIVERY": "9599"
     }
 }
