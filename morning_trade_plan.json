@@ -1,25 +1,64 @@
 {
-    "trading_date": "2026-12-17",
-    "generated_at": "2026-12-17 14:43:47 IST",
+    "trading_date": "2026-12-18",
+    "generated_at": "2026-12-18 14:37:37 IST",
     "source": "morning_refiner",
     "market_regime": "BULLISH",
-    "gap_prediction_pct": 0.862267609767339,
+    "gap_prediction_pct": 2.0286672528620096,
     "gap_bias": "Strong Bullish Open (Gap Up > 0.5%)",
     "min_morning_score": 60.0,
     "earnings_result_today": [],
     "symbols": {
-        "LT": "11483"
+        "SIEMENS": "3150",
+        "ABB": "13",
+        "LUPIN": "10440",
+        "CESC": "628"
     },
     "rankings": [
         {
-            "symbol": "LT",
+            "symbol": "SIEMENS",
+            "morning_score": 70.0,
+            "screener_score": 100,
+            "sentiment_7d": 0.0,
+            "sector": "Infra",
+            "vol_ratio": 8.1,
+            "rsi": 63.0,
+            "security_id": "3150",
+            "in_evening_plan": true,
+            "earnings_result_today": false
+        },
+        {
+            "symbol": "ABB",
             "morning_score": 64.0,
             "screener_score": 90,
             "sentiment_7d": 0.0,
             "sector": "Infra",
-            "vol_ratio": 2.2,
-            "rsi": 66.0,
-            "security_id": "11483",
+            "vol_ratio": 2.6,
+            "rsi": 64.0,
+            "security_id": "13",
+            "in_evening_plan": true,
+            "earnings_result_today": false
+        },
+        {
+            "symbol": "LUPIN",
+            "morning_score": 64.0,
+            "screener_score": 90,
+            "sentiment_7d": 0.0,
+            "sector": "Pharma",
+            "vol_ratio": 1.9,
+            "rsi": 68.0,
+            "security_id": "10440",
+            "in_evening_plan": true,
+            "earnings_result_today": false
+        },
+        {
+            "symbol": "CESC",
+            "morning_score": 61.0,
+            "screener_score": 85,
+            "sentiment_7d": 0.0,
+            "sector": "Power",
+            "vol_ratio": 1.8,
+            "rsi": 63.0,
+            "security_id": "628",
             "in_evening_plan": true,
             "earnings_result_today": false
         }
