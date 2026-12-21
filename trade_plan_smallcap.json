@@ -1,10 +1,8 @@
 {
-    "trading_date": "2026-12-19",
-    "generated_at": "2026-12-18 21:48:04 IST",
+    "trading_date": "2026-12-22",
+    "generated_at": "2026-12-22 01:22:10 IST",
     "universe": "small",
     "symbols": {
-        "BSE": "19585",
-        "NYKAA": "6545",
-        "DELHIVERY": "9599"
+        "BSE": "19585"
     }
 }

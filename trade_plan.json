@@ -1,12 +1,12 @@
 {
-    "trading_date": "2026-12-19",
-    "generated_at": "2026-12-18 21:47:59 IST",
+    "trading_date": "2026-12-22",
+    "generated_at": "2026-12-22 01:22:07 IST",
     "universe": "large",
     "symbols": {
-        "NYKAA": "6545",
-        "BALKRISIND": "335",
-        "ALKEM": "11703",
-        "LT": "11483",
-        "MARICO": "4067"
+        "HAL": "2303",
+        "AUROPHARMA": "275",
+        "BIOCON": "11373",
+        "BOSCHLTD": "2181",
+        "CROMPTON": "17094"
     }
 }
