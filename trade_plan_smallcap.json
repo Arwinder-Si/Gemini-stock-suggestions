@@ -1,8 +1,6 @@
 {
-    "trading_date": "2026-12-22",
-    "generated_at": "2026-12-22 01:22:10 IST",
+    "trading_date": "2026-12-23",
+    "generated_at": "2026-12-22 23:06:20 IST",
     "universe": "small",
-    "symbols": {
-        "BSE": "19585"
-    }
+    "symbols": {}
 }
