@@ -1,25 +1,38 @@
 {
-    "trading_date": "2026-12-22",
-    "generated_at": "2026-12-22 15:18:59 IST",
+    "trading_date": "2026-12-23",
+    "generated_at": "2026-12-23 15:01:17 IST",
     "source": "morning_refiner",
     "market_regime": "BULLISH",
-    "gap_prediction_pct": 0.3120435336256613,
-    "gap_bias": "Mild Bullish Open",
+    "gap_prediction_pct": 1.1005646603622297,
+    "gap_bias": "Strong Bullish Open (Gap Up > 0.5%)",
     "min_morning_score": 60.0,
     "earnings_result_today": [],
     "symbols": {
-        "HAL": "2303"
+        "LAURUSLABS": "19234",
+        "LTTS": "18564"
     },
     "rankings": [
         {
-            "symbol": "HAL",
-            "morning_score": 62.0,
+            "symbol": "LAURUSLABS",
+            "morning_score": 67.0,
             "screener_score": 95,
             "sentiment_7d": 0.0,
-            "sector": "Defence",
-            "vol_ratio": 3.3,
+            "sector": "Pharma",
+            "vol_ratio": 2.5,
+            "rsi": 66.0,
+            "security_id": "19234",
+            "in_evening_plan": true,
+            "earnings_result_today": false
+        },
+        {
+            "symbol": "LTTS",
+            "morning_score": 67.0,
+            "screener_score": 95,
+            "sentiment_7d": 0.0,
+            "sector": "IT",
+            "vol_ratio": 2.6,
             "rsi": 69.0,
-            "security_id": "2303",
+            "security_id": "18564",
             "in_evening_plan": true,
             "earnings_result_today": false
         }
