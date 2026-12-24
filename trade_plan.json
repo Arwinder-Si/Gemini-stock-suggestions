@@ -1,12 +1,11 @@
 {
-    "trading_date": "2026-12-24",
-    "generated_at": "2026-12-23 22:53:00 IST",
+    "trading_date": "2026-12-25",
+    "generated_at": "2026-12-24 22:48:49 IST",
     "universe": "large",
     "symbols": {
-        "NATCOPHARM": "3918",
         "BOSCHLTD": "2181",
-        "PHOENIXLTD": "14552",
-        "CIPLA": "694",
-        "LAURUSLABS": "19234"
+        "EXIDEIND": "676",
+        "GLAND": "1186",
+        "LICHSGFIN": "1997"
     }
 }
