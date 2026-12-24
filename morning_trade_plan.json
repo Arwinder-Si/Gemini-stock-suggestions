@@ -1,38 +1,51 @@
 {
-    "trading_date": "2026-12-23",
-    "generated_at": "2026-12-23 15:01:17 IST",
+    "trading_date": "2026-12-24",
+    "generated_at": "2026-12-24 15:18:09 IST",
     "source": "morning_refiner",
     "market_regime": "BULLISH",
-    "gap_prediction_pct": 1.1005646603622297,
+    "gap_prediction_pct": 1.0913563428999733,
     "gap_bias": "Strong Bullish Open (Gap Up > 0.5%)",
     "min_morning_score": 60.0,
     "earnings_result_today": [],
     "symbols": {
-        "LAURUSLABS": "19234",
-        "LTTS": "18564"
+        "NATCOPHARM": "3918",
+        "PHOENIXLTD": "14552",
+        "BOSCHLTD": "2181"
     },
     "rankings": [
         {
-            "symbol": "LAURUSLABS",
+            "symbol": "NATCOPHARM",
             "morning_score": 67.0,
             "screener_score": 95,
             "sentiment_7d": 0.0,
             "sector": "Pharma",
-            "vol_ratio": 2.5,
-            "rsi": 66.0,
-            "security_id": "19234",
+            "vol_ratio": 5.2,
+            "rsi": 60.0,
+            "security_id": "3918",
             "in_evening_plan": true,
             "earnings_result_today": false
         },
         {
-            "symbol": "LTTS",
-            "morning_score": 67.0,
-            "screener_score": 95,
+            "symbol": "PHOENIXLTD",
+            "morning_score": 61.0,
+            "screener_score": 85,
             "sentiment_7d": 0.0,
-            "sector": "IT",
-            "vol_ratio": 2.6,
-            "rsi": 69.0,
-            "security_id": "18564",
+            "sector": "Realty",
+            "vol_ratio": 2.1,
+            "rsi": 57.0,
+            "security_id": "14552",
+            "in_evening_plan": true,
+            "earnings_result_today": false
+        },
+        {
+            "symbol": "BOSCHLTD",
+            "morning_score": 61.0,
+            "screener_score": 85,
+            "sentiment_7d": 0.0,
+            "sector": "Auto",
+            "vol_ratio": 4.1,
+            "rsi": 76.0,
+            "security_id": "2181",
             "in_evening_plan": true,
             "earnings_result_today": false
         }
