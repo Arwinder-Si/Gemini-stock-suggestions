@@ -1,11 +1,11 @@
 {
-    "trading_date": "2026-12-26",
-    "generated_at": "2026-12-25 22:46:56 IST",
+    "trading_date": "2026-12-29",
+    "generated_at": "2026-12-29 02:22:21 IST",
     "universe": "large",
     "symbols": {
-        "BOSCHLTD": "2181",
         "EXIDEIND": "676",
-        "GLAND": "1186",
-        "LICHSGFIN": "1997"
+        "BOSCHLTD": "2181",
+        "SONACOMS": "4684",
+        "PHOENIXLTD": "14552"
     }
 }
