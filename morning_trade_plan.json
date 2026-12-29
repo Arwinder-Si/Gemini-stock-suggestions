@@ -1,9 +1,9 @@
 {
-    "trading_date": "2026-12-28",
-    "generated_at": "2026-12-28 16:18:54 IST",
+    "trading_date": "2026-12-29",
+    "generated_at": "2026-12-29 15:54:26 IST",
     "source": "morning_refiner",
     "market_regime": "BULLISH",
-    "gap_prediction_pct": 0.3578301823409171,
+    "gap_prediction_pct": 0.49940546529840746,
     "gap_bias": "Mild Bullish Open",
     "min_morning_score": 60.0,
     "earnings_result_today": [],
