@@ -1,9 +1,10 @@
 {
-    "trading_date": "2026-12-30",
-    "generated_at": "2026-12-29 23:36:01 IST",
+    "trading_date": "2026-12-31",
+    "generated_at": "2026-12-30 23:13:09 IST",
     "universe": "small",
     "symbols": {
-        "MOTILALOFS": "14947",
-        "IREDA": "20261"
+        "NYKAA": "6545",
+        "POLICYBZR": "6656",
+        "COFORGE": "11543"
     }
 }
