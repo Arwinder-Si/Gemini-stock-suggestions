@@ -1,10 +1,6 @@
 {
-    "trading_date": "2026-12-31",
-    "generated_at": "2026-12-30 23:13:09 IST",
+    "trading_date": "2027-01-01",
+    "generated_at": "2026-12-31 23:27:07 IST",
     "universe": "small",
-    "symbols": {
-        "NYKAA": "6545",
-        "POLICYBZR": "6656",
-        "COFORGE": "11543"
-    }
+    "symbols": {}
 }

@@ -1,12 +1,12 @@
 {
-    "trading_date": "2026-12-31",
-    "generated_at": "2026-12-30 23:13:07 IST",
+    "trading_date": "2027-01-01",
+    "generated_at": "2026-12-31 23:27:04 IST",
     "universe": "large",
     "symbols": {
-        "BAJFINANCE": "317",
-        "PHOENIXLTD": "14552",
-        "AUROPHARMA": "275",
-        "GRASIM": "1232",
-        "SONACOMS": "4684"
+        "BAJAJ-AUTO": "16669",
+        "EMAMILTD": "13517",
+        "TORNTPOWER": "13786",
+        "MRF": "2277",
+        "ABBOTINDIA": "17903"
     }
 }
