@@ -1,12 +1,12 @@
 {
-    "trading_date": "2027-01-01",
-    "generated_at": "2026-12-31 23:27:04 IST",
+    "trading_date": "2027-01-02",
+    "generated_at": "2027-01-01 23:46:17 IST",
     "universe": "large",
     "symbols": {
-        "BAJAJ-AUTO": "16669",
-        "EMAMILTD": "13517",
+        "AFFLE": "11343",
+        "EICHERMOT": "910",
         "TORNTPOWER": "13786",
-        "MRF": "2277",
-        "ABBOTINDIA": "17903"
+        "IOC": "1624",
+        "MRF": "2277"
     }
 }
